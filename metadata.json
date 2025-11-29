@@ -1,0 +1,5 @@
+{
+  "name": "Copy of NeuroCode Platformer",
+  "description": "A 1024x1024 pixel game where you use Gemini AI to write the code that controls your character. Ask the AI to make you run, jump, or fly to solve the level.",
+  "requestFramePermissions": []
+}
